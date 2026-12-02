@@ -7,15 +7,15 @@ Product Manager at a bespoke software studio. I spend my days on discovery, prio
 - Customer experience and operations around software delivery;
 - Translating business problems into things engineers can build.
 
-#### 🛠️ What I'm studying
+#### 🤓 What I'm studying
 - Git, GitHub and shipping small projects end to end (commit → pull request → deploy);
 - Building with AI tools, from prototypes to production;
 - Bitcoin and the technology behind it.
 
-#### 🌱 Beyond work
-Veganism, bio-psychosocial anthropology, STEM and astronomy.
+#### 🔭 Beyond work
+STEM, astronomy, bio-psychosocial anthropology, and veganism.
 
-#### 🤝 Let's talk
+#### 🗣️ Let's talk
 Open to swapping ideas on product being build with AI.
 - ✉️ [E-mail](mailto:p.oliveiram@gmail.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/pedro-oliveira-martins)
